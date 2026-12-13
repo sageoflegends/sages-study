@@ -1,8 +1,14 @@
 body {
-  background-color: lightblue;
+  background-color: rgb(204,255,152);
 }
 
 h1 {
-  color: navy;
-  margin-left: 20px;
+  color: rgb(9, 63, 31);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+
+p {
+  color: rgb(9, 63, 31);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+

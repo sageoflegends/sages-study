@@ -3,12 +3,12 @@ body {
 }
 
 h1 {
-  /* color: rgb(14, 13, 74); */
   color: black;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  margin-top: 15px;
-  margin-left: 10px;
-  margin-right: 10px;
+  margin-top: 25px;
+  margin-left: 25px;
+  margin-right: 25px;
+  text-align: center;
 }
 
 p {
@@ -20,7 +20,23 @@ a {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
+br {
+  display: block;
+  line-height: 4px;
+}
+
+.p-novel__body {
+  margin-bottom: 35px;
+}
+
 .p-novel__text {
   margin-left: 25px;
   margin-right: 25px;
+}
+
+.toc {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+
 }
